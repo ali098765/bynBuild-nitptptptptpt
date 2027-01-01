@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مترجمه</string>
+    <string name="notification_channel_name">الترجمة الفورية العائمة</string>
+    <string name="notification_channel_desc">إشعار مستمر لإدارة خدمة الترجمة النصية العائمة لصوت الجهاز</string>
+    <string name="notification_title">مترجمه — الترجمة النصية نشطة</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="action_clear">مسح</string>
+    <string name="action_passthrough_on">قفل النافذة</string>
+    <string name="action_passthrough_off">فك القفل</string>
+</resources>
